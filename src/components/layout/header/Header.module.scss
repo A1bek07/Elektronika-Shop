@@ -1,0 +1,257 @@
+$black: #000;
+$white: #fff;
+$gray: #6b7280;
+$blue: #2563eb;
+
+.wrapper {
+  width: 100%;
+}
+
+/* ===== TOP BAR ===== */
+.headerHeader {
+  background: $black;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 60px;
+  color: $white;
+  font-size: 14px;
+}
+
+.apple {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  h2 {
+    font-size: 14px;
+    font-weight: 400;
+    color: #a1a1a1;
+  }
+
+  a {
+    color: $white;
+    font-weight: 500;
+    text-decoration: underline;
+
+    &:hover {
+      color: $blue;
+    }
+  }
+}
+
+.headerHeader > h2 {
+  cursor: pointer;
+
+  &:hover {
+    color: $blue;
+  }
+}
+
+/* TOGGLE */
+.headerHeader input[type="checkbox"] {
+  width: 36px;
+  height: 20px;
+  appearance: none;
+  background: #4b5563;
+  border-radius: 999px;
+  position: relative;
+  cursor: pointer;
+
+  &::before {
+    content: "";
+    position: absolute;
+    width: 16px;
+    height: 16px;
+    background: white;
+    border-radius: 50%;
+    top: 2px;
+    left: 2px;
+    transition: 0.3s;
+  }
+
+  &:checked {
+    background: $blue;
+  }
+
+  &:checked::before {
+    transform: translateX(16px);
+  }
+}
+
+/* ===== MAIN HEADER ===== */
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 60px;
+  height: 90px;
+  background: $white;
+}
+
+/* LOGO */
+.HeaderLogo img {
+  width: 100px;
+  cursor: pointer;
+}
+
+/* MENU */
+.HeaderMenu {
+  display: flex;
+  gap: 40px;
+
+  a {
+    text-decoration: none;
+    position: relative;
+
+    p {
+      font-size: 14px;
+      font-weight: 600;
+      color: $black;
+      transition: 0.25s;
+    }
+
+    &::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: -6px;
+      width: 0;
+      height: 2px;
+      background: $blue;
+      transition: 0.3s;
+    }
+
+    &:hover {
+      p {
+        color: $blue;
+      }
+
+      &::after {
+        width: 100%;
+      }
+    }
+
+    &.active {
+      p {
+        color: $blue;
+      }
+
+      &::after {
+        width: 100%;
+      }
+    }
+  }
+}
+
+/* BUTTON */
+.HeaderBtn button {
+  padding: 10px 24px;
+  border-radius: 999px;
+  border: 2px solid $blue;
+  background: transparent;
+  color: $blue;
+  font-weight: 600;
+  cursor: pointer;
+
+  &:hover {
+    background: $blue;
+    color: $white;
+  }
+}
+
+/* ICONS */
+.HeaderImg {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+
+  img {
+    width: 26px;
+    cursor: pointer;
+    transition: 0.3s;
+
+    &:hover {
+      transform: scale(1.2);
+    }
+  }
+}
+
+/* ========================= */
+/* 📱 MOBILE (0 - 576px) */
+/* ========================= */
+@media (max-width: 576px) {
+  .headerHeader {
+    padding: 0 15px;
+    font-size: 12px;
+  }
+
+  .header {
+    padding: 0 15px;
+    height: 70px;
+  }
+
+  .HeaderMenu {
+    display: none; // меню жашырабыз
+  }
+
+  .HeaderBtn {
+    display: none;
+  }
+
+  .HeaderImg {
+    gap: 10px;
+
+    img {
+      width: 22px;
+    }
+  }
+
+  .HeaderLogo img {
+    width: 80px;
+  }
+}
+
+/* ========================= */
+/* 📱 TABLET (577px - 992px) */
+/* ========================= */
+@media (max-width: 992px) {
+  .headerHeader {
+    padding: 0 30px;
+  }
+
+  .header {
+    padding: 0 30px;
+  }
+
+  .HeaderMenu {
+    gap: 20px;
+
+    a p {
+      font-size: 13px;
+    }
+  }
+
+  .HeaderBtn button {
+    padding: 8px 18px;
+    font-size: 14px;
+  }
+}
+
+/* ========================= */
+/* 💻 SMALL LAPTOP (993px - 1200px) */
+/* ========================= */
+@media (max-width: 1200px) {
+  .header {
+    padding: 0 40px;
+  }
+
+  .headerHeader {
+    padding: 0 40px;
+  }
+
+  .HeaderMenu {
+    gap: 30px;
+  }
+}

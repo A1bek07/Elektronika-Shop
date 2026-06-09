@@ -1,0 +1,50 @@
+#home {
+  .home {
+    .homeImg {
+      img {
+        margin-left: -50px;
+      }
+    }
+    .homeTema {
+      margin-top: 50px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .newProducts {
+      display: flex;
+      gap: 100px;
+      .productBlog {
+        .img2 {
+          img {
+            margin-top: -150px;
+          }
+        }
+        p {
+          width: 185px;
+          height: 65px;
+          font-weight: 300;
+          color: #000000;
+        }
+        h5 {
+          font-weight: 400;
+          font-size: 16px;
+          color: #666666;
+          margin-top: 15px;
+        }
+        h4 {
+          font-weight: 700;
+          font-size: 20px;
+          margin-top: 7px;
+          color: #000000;
+        }
+      }
+    }
+    .zipi {
+      margin-top: 100px;
+      img {
+        margin-left: -50px;
+      }
+    }
+  }
+}

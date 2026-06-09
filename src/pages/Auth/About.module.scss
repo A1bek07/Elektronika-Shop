@@ -1,0 +1,128 @@
+.container {
+  max-width: 1200px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.abot_tema {
+  margin-top: 50px;
+  margin-left: 100px;
+
+  h1 {
+    font-size: 28px;
+    font-weight: 600;
+  }
+}
+
+//////////////////////////////////////
+//////////////////////////////////////
+.blog,
+.blog2,
+.blog3,
+.blog4 {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 60px;
+  margin: 80px auto;
+  flex-wrap: nowrap;
+}
+
+.blog,
+.blog3 {
+  background: black;
+  color: white;
+  padding: 40px 20px;
+}
+
+.blog_text {
+  flex: 1;
+
+  h1 {
+    font-size: 32px;
+    font-weight: 500;
+    margin-bottom: 20px;
+  }
+
+  p {
+    font-size: 16px;
+    line-height: 1.6;
+    max-width: 500px;
+  }
+}
+
+.blog_img {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+
+  img {
+    width: 100%;
+    max-width: 400px;
+    height: auto;
+  }
+}
+
+// 💻 LAPTOP FIX (≤ 1200px)
+@media (max-width: 1200px) {
+  .blog,
+  .blog2,
+  .blog3,
+  .blog4 {
+    gap: 40px;
+  }
+
+  .blog_text h1 {
+    font-size: 26px;
+  }
+
+  .blog_text p {
+    font-size: 15px;
+  }
+}
+
+//////////////////////////////////////
+// 📱 TABLET (≤ 992px)
+//////////////////////////////////////
+@media (max-width: 992px) {
+  .blog,
+  .blog2,
+  .blog3,
+  .blog4 {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .blog_text {
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .blog_text p {
+    max-width: 100%;
+  }
+}
+
+//////////////////////////////////////
+// 📱 PHONE (≤ 576px)
+//////////////////////////////////////
+@media (max-width: 576px) {
+  .blog,
+  .blog3 {
+    padding: 20px 10px;
+  }
+
+  .abot_tema h1 {
+    font-size: 22px;
+  }
+
+  .blog_text h1 {
+    font-size: 22px;
+  }
+
+  .blog_text p {
+    font-size: 14px;
+  }
+}

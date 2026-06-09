@@ -1,0 +1,170 @@
+.contact {
+  padding: 60px 0;
+  background: #fff;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 40px;
+}
+
+.left {
+  h2 {
+    font-size: 32px;
+    margin-bottom: 10px;
+  }
+
+  p {
+    color: #666;
+    margin-bottom: 30px;
+  }
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+
+  label {
+    font-size: 14px;
+    margin-bottom: 6px;
+    display: block;
+    font-weight: 500;
+  }
+
+  input,
+  textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    outline: none;
+    font-size: 14px;
+    transition: 0.3s;
+
+    &:focus {
+      border-color: #0d6efd;
+    }
+  }
+
+  textarea {
+    resize: vertical;
+    min-height: 120px;
+  }
+
+  button {
+    width: 140px;
+    padding: 12px;
+    background: #0d6efd;
+    color: #fff;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s;
+
+    &:hover {
+      background: #0b5ed7;
+    }
+  }
+}
+
+.row {
+  display: flex;
+  gap: 20px;
+
+  div {
+    flex: 1;
+  }
+}
+
+.right {
+  background: #f5f7ff;
+  padding: 30px;
+  border-radius: 10px;
+  height: fit-content;
+
+  .info {
+    margin-bottom: 20px;
+
+    &:last-child {
+      margin-bottom: 0;
+    }
+
+    h4 {
+      margin-bottom: 6px;
+      font-size: 16px;
+      font-weight: 600;
+      color: #222;
+    }
+
+    p,
+    a {
+      color: #555;
+      font-size: 14px;
+      text-decoration: none;
+      line-height: 1.6;
+      transition: 0.3s;
+    }
+
+    a:hover {
+      color: #0d6efd;
+    }
+  }
+}
+
+@media (max-width: 992px) {
+  .container {
+    grid-template-columns: 1fr;
+  }
+
+  .right {
+    order: -1;
+  }
+}
+
+@media (max-width: 768px) {
+  .contact {
+    padding: 40px 15px;
+  }
+
+  .row {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .left {
+    h2 {
+      font-size: 28px;
+    }
+  }
+
+  .right {
+    padding: 20px;
+  }
+
+  .form {
+    button {
+      width: 100%;
+    }
+  }
+}
+
+@media (max-width: 480px) {
+  .left {
+    h2 {
+      font-size: 24px;
+    }
+  }
+
+  .form {
+    input,
+    textarea {
+      padding: 10px;
+    }
+  }
+}

@@ -1,0 +1,344 @@
+.checkout {
+  width: 100%;
+  padding: 20px 0;
+  background: #fff;
+  font-family: Arial, sans-serif;
+  box-sizing: border-box; /* Өлчөмдөр туура болушу үчүн */
+}
+
+.container {
+  width: 95%;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+.left {
+  flex: 2.2;
+}
+
+.right {
+  flex: 1;
+}
+
+.breadcrumb {
+  font-size: 12px;
+  color: #777;
+  display: flex;
+  gap: 6px;
+  margin-bottom: 15px;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  h2 {
+    font-size: 28px;
+    font-weight: 700;
+    color: #000;
+  }
+}
+
+.signBtn {
+  padding: 8px 22px;
+  border-radius: 20px;
+  border: 1px solid #1a73e8;
+  background: transparent;
+  color: #1a73e8;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 600;
+  transition: 0.3s;
+
+  &:hover {
+    background: #1a73e8;
+    color: #fff;
+  }
+}
+
+.form {
+  margin-top: 25px;
+
+  h3 {
+    font-size: 16px;
+    font-weight: 700;
+    margin-bottom: 20px;
+    color: #000;
+  }
+
+  button {
+    width: 100%;
+    height: 45px;
+    margin-top: 15px;
+    border: none;
+    border-radius: 6px;
+    background: linear-gradient(135deg, #0b57d0, #1a73e8);
+    color: #fff;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+    box-shadow: 0 4px 12px rgba(11, 87, 208, 0.25);
+
+    &:hover {
+      background: linear-gradient(135deg, #0842a0, #0b57d0);
+      box-shadow: 0 6px 16px rgba(11, 87, 208, 0.35);
+    }
+
+    &:active {
+      transform: scale(0.97);
+    }
+  }
+}
+
+.inputBox {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 18px;
+
+  label {
+    font-size: 12px;
+    font-weight: 600;
+    color: #000;
+  }
+
+  input,
+  select {
+    height: 36px;
+    border: 1px solid #ddd;
+    padding: 0 10px;
+    outline: none;
+    font-size: 13px;
+    border-radius: 4px;
+    background: #fff;
+    transition: 0.2s;
+  }
+
+  input:focus,
+  select:focus {
+    border: 1px solid #1a73e8;
+    box-shadow: 0 0 0 2px rgba(26, 115, 232, 0.1);
+  }
+}
+
+/* RIGHT SIDE */
+.progress {
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-top: 20px;
+  margin-bottom: 25px;
+}
+
+.line {
+  position: absolute;
+  top: 14px;
+  left: 30px;
+  right: 30px;
+  height: 2px;
+  background: #ddd;
+  z-index: 1;
+}
+
+.stepActive,
+.step {
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+
+  span {
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 12px;
+    font-weight: 700;
+  }
+
+  p {
+    font-size: 11px;
+    color: #777;
+  }
+}
+
+.stepActive span {
+  background: #0b57d0;
+  color: white;
+}
+
+.step span {
+  background: #fff;
+  border: 2px solid #ddd;
+  color: #000;
+}
+
+/* SUMMARY */
+.summary {
+  background: #f6f8fc;
+  padding: 18px;
+  border-radius: 8px;
+
+  h3 {
+    font-size: 14px;
+    font-weight: 700;
+    margin-bottom: 10px;
+    color: #000;
+  }
+}
+
+.itemsCount {
+  font-size: 11px;
+  color: #777;
+  margin-bottom: 15px;
+}
+
+/* PRODUCT CARD */
+.product {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 15px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #e5e5e5;
+}
+
+/* PRODUCT IMAGE */
+.productImg {
+  width: 60px;
+  height: 60px;
+  border-radius: 6px;
+  overflow: hidden;
+  background: #eee;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+}
+
+/* PRODUCT INFO */
+.productInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+
+  h4 {
+    font-size: 12px;
+    font-weight: 600;
+    color: #000;
+    line-height: 1.3;
+  }
+
+  p {
+    font-size: 11px;
+    color: #777;
+  }
+
+  span {
+    font-size: 13px;
+    font-weight: 700;
+    color: #000;
+  }
+}
+
+/* DELETE BUTTON */
+.deleteBtn {
+  margin-top: 5px;
+  border: none;
+  background: transparent;
+  color: #e53935;
+  font-size: 11px;
+  cursor: pointer;
+
+  &:hover {
+    text-decoration: underline;
+  }
+}
+
+/* TOTAL */
+.total {
+  margin-top: 15px;
+  padding-top: 10px;
+  border-top: 1px solid #ddd;
+  display: flex;
+  justify-content: space-between;
+
+  h4 {
+    font-size: 13px;
+    font-weight: 700;
+  }
+
+  span {
+    font-size: 15px;
+    font-weight: 700;
+    color: #0b57d0;
+  }
+}
+
+/* --- ADAPTATION SECTION --- */
+
+/* Ноутбуктар үчүн (1024px чейин) */
+@media screen and (max-width: 1024px) {
+  .container {
+    gap: 20px;
+  }
+  .header h2 {
+    font-size: 24px;
+  }
+}
+
+/* Планшеттер үчүн (900px чейин) */
+@media screen and (max-width: 900px) {
+  .container {
+    flex-direction: column; /* Эки блок бири-биринин астына түшөт */
+  }
+  .left,
+  .right {
+    width: 100%;
+    flex: none;
+  }
+  /* Планшетте биринчи Төлөм (Summary) блогу көрүнүшү үчүн: */
+  .container {
+    display: flex;
+    flex-direction: column-reverse; /* Астындагы блокту өйдө чыгаруу (кааласаңыз) */
+  }
+}
+
+/* Телефондор үчүн (600px чейин) */
+@media screen and (max-width: 600px) {
+  .checkout {
+    padding: 10px 0;
+  }
+  .header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+  }
+  .signBtn {
+    width: 100%;
+    text-align: center;
+  }
+  .line {
+    left: 20px;
+    right: 20px;
+  }
+  .step,
+  .stepActive {
+    p {
+      font-size: 10px;
+      text-align: center;
+    }
+  }
+}

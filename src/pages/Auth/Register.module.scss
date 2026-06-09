@@ -1,0 +1,164 @@
+#register {
+  width: 100%;
+  min-height: 100vh;
+  background: linear-gradient(120deg, #4da3ff, #7b61ff, #00d4ff);
+  display: flex;
+  align-items: center;
+  padding: 40px 20px; /* Телефондо капталдары жабышып калбашы үчүн 20px коштум */
+  font-family: Arial, sans-serif;
+  box-sizing: border-box;
+}
+
+.register {
+  display: flex;
+  margin: auto;
+  width: 450px;
+  background: white;
+  border-radius: 10px;
+  padding: 45px 35px;
+  box-shadow: 0px 10px 25px rgba(0, 0, 0, 0.25);
+  box-sizing: border-box; /* Өлчөмдөр туура эсептелиши үчүн */
+}
+
+.inpRes {
+  display: flex;
+  flex-direction: column;
+  margin: auto;
+  width: 100%; /* Ичиндеги элементтер толук батышы үчүн */
+
+  h1 {
+    font-size: 30px;
+    font-weight: 800;
+    margin-bottom: 10px;
+    color: #000;
+  }
+
+  h3 {
+    font-size: 14px;
+    font-weight: 500;
+    color: #666;
+    margin-bottom: 25px;
+  }
+
+  input {
+    width: 100%;
+    height: 45px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    padding: 0 15px;
+    font-size: 14px;
+    outline: none;
+    transition: 0.2s;
+    margin-bottom: 15px;
+    box-sizing: border-box;
+  }
+
+  input:focus {
+    border: 1px solid #3f7cff;
+  }
+
+  br {
+    display: none;
+  }
+}
+
+#ok {
+  width: 100%;
+  height: 48px;
+  border: none;
+  border-radius: 6px;
+  background: linear-gradient(90deg, #3f7cff, #00d4ff);
+  color: white;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: 0.3s;
+}
+
+#ok:hover {
+  opacity: 0.9;
+}
+
+#google {
+  width: 100%;
+  height: 48px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  background: white;
+  cursor: pointer;
+  margin-top: 12px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #000;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  transition: 0.3s;
+}
+
+#google:hover {
+  background: #f5f5f5;
+}
+
+#google img {
+  width: 20px;
+  height: 20px;
+}
+
+.perehod {
+  margin-top: 20px;
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+  align-items: center;
+
+  h2 {
+    font-size: 14px;
+    font-weight: 500;
+    color: #333;
+    margin: 0; /* Дефолттук маргиндерди алып салдык */
+  }
+
+  a {
+    font-size: 14px;
+    font-weight: 700;
+    color: #3f7cff;
+    text-decoration: none;
+  }
+
+  a:hover {
+    text-decoration: underline;
+  }
+}
+
+/* --- АДАПТАЦИЯ (Мобилдик түзмөктөр үчүн) --- */
+
+@media screen and (max-width: 500px) {
+  #register {
+    padding: 20px 15px;
+  }
+
+  .register {
+    width: 100%; /* Телефондо форма толук экран болот */
+    padding: 30px 20px; /* Ички боштуктарды азайттык */
+  }
+
+  .inpRes {
+    h1 {
+      font-size: 24px; /* Текстти кичирейттик */
+      text-align: center;
+    }
+    h3 {
+      text-align: center;
+      font-size: 13px;
+    }
+  }
+
+  .perehod {
+    flex-direction: row;
+    flex-wrap: wrap; /* Эгер текст батпай калса, астына түшөт */
+    text-align: center;
+  }
+}

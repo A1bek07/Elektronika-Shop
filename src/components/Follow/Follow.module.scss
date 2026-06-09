@@ -1,0 +1,111 @@
+.follow {
+  .flowtema {
+    h1 {
+      margin-right: 510px;
+      color: black;
+    }
+  }
+
+  .flowblog {
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+
+    .blog {
+      margin-top: 50px;
+
+      p {
+        width: 185px;
+        height: 126px;
+        font-size: 14px;
+        line-height: 1.5;
+        margin-left: 20px;
+        color: #000000;
+      }
+
+      h5 {
+        margin-left: 50px;
+        color: #a2a6b0;
+        margin-top: 40px;
+      }
+    }
+  }
+
+  /* ========================= */
+  /* 💻 NOTEBOOK */
+  /* ========================= */
+  @media (max-width: 1200px) {
+    .flowtema {
+      h1 {
+        margin-right: 200px; // чоң margin кетирилди
+      }
+    }
+
+    .flowblog {
+      gap: 20px;
+
+      .blog {
+        p {
+          width: 170px;
+          margin-left: 10px;
+        }
+
+        h5 {
+          margin-left: 30px;
+        }
+      }
+    }
+  }
+
+  /* ========================= */
+  /* 📱 TABLET */
+  /* ========================= */
+  @media (max-width: 900px) {
+    .flowtema {
+      h1 {
+        margin-right: 0;
+        text-align: center;
+      }
+    }
+
+    .flowblog {
+      justify-content: center;
+
+      .blog {
+        width: 45%;
+        margin-top: 30px;
+
+        p {
+          width: 100%;
+          height: auto;
+          margin-left: 0;
+        }
+
+        h5 {
+          margin-left: 0;
+          text-align: center;
+        }
+      }
+    }
+  }
+
+  /* ========================= */
+  /* 📲 PHONE */
+  /* ========================= */
+  @media (max-width: 600px) {
+    .flowblog {
+      flex-direction: column;
+      align-items: center;
+
+      .blog {
+        width: 100%;
+        max-width: 320px;
+        text-align: center;
+
+        p {
+          width: 100%;
+        }
+      }
+    }
+  }
+}

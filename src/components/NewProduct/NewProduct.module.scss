@@ -1,0 +1,149 @@
+.products {
+  padding: 40px 15px; // Капталдарынан кичине боштук коштук (мобилдик үчүн маанилүү)
+}
+
+.top {
+  margin-bottom: 20px;
+
+  h1 {
+    font-size: 28px;
+    font-weight: 700;
+
+    // Планшет жана телефон үчүн текстти кичирейтүү
+    @media (max-width: 768px) {
+      font-size: 24px;
+      text-align: center;
+    }
+  }
+}
+
+.list {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+
+  // Мобилдик түзмөктөрдө карталардын ортосундагы аралыкты азайтуу
+  @media (max-width: 480px) {
+    gap: 15px;
+  }
+}
+
+.empty {
+  font-size: 22px;
+  font-weight: 600;
+  margin-top: 20px;
+  text-align: center;
+}
+
+.card {
+  width: 220px; // Ноутбук үчүн стандарт
+  background: #fff;
+  border-radius: 10px;
+  padding: 15px;
+  border: 1px solid #f0f0f0;
+  transition: 0.3s;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+
+  &:hover {
+    transform: translateY(-5px);
+    box-shadow: 0px 8px 25px rgba(0, 0, 0, 0.12);
+  }
+
+  // Планшет үчүн (экиден же үчтөн тизилиш үчүн)
+  @media (max-width: 768px) {
+    width: calc(45% - 10px); // Экөө катар турушу үчүн
+    min-width: 160px;
+  }
+
+  // Телефон үчүн (бирден же кичирээк экиден)
+  @media (max-width: 480px) {
+    width: 100%; // Толук экран
+    padding: 10px;
+  }
+}
+
+.stock {
+  font-size: 13px;
+  color: green;
+  margin-bottom: 10px;
+}
+
+.image {
+  width: 100%;
+  height: 160px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 15px;
+
+  img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+  }
+
+  @media (max-width: 480px) {
+    height: 140px; // Телефондо сүрөттү бир аз кичирейтүү
+  }
+}
+
+.rating {
+  font-size: 14px;
+  margin-bottom: 10px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+
+  span {
+    font-size: 13px;
+    color: gray;
+  }
+}
+
+.title {
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 18px;
+  margin-bottom: 10px;
+  height: 38px;
+  overflow: hidden;
+
+  @media (max-width: 480px) {
+    font-size: 13px;
+    height: 34px;
+  }
+}
+
+.description {
+  font-size: 14px;
+  color: #6b7280;
+  line-height: 1.4;
+  margin-bottom: 15px;
+
+  @media (max-width: 768px) {
+    display: none;
+  }
+}
+
+.bottom {
+  margin-top: auto;
+}
+
+.oldPrice {
+  font-size: 14px;
+  color: gray;
+  text-decoration: line-through;
+}
+
+.price {
+  font-size: 20px;
+  font-weight: 800;
+
+  @media (max-width: 480px) {
+    font-size: 18px;
+  }
+}
