@@ -63,23 +63,17 @@ const MainContext = ({ children }) => {
     readChek();
   }
 
-  // async function readChek() {
-  //   let res = await axios.get(API_Chekout);
-  //   setChek(res.data.data);
-  // }
   async function readChek() {
     try {
       let res = await axios.get(API_Chekout);
       const rawData = res.data.data;
 
-      // API'ден келген татаал структураны таза массивге айлантабыз
       const cleanedData = rawData.flatMap((item) => {
-        // Объекттин ичиндеги сандык ачкычтарды ("0", "1" ж.б.) гана бөлүп алабыз
         return Object.keys(item)
           .filter((key) => !isNaN(key))
           .map((key) => ({
             ...item[key],
-            parentId: item._id, // Керек болсо негизги IDни сактап койсо болот
+            parentId: item._id,
           }));
       });
 

@@ -16,7 +16,6 @@ const AuthContext = ({ children }) => {
 
   const GoogleProvider = new GoogleAuthProvider();
 
-  // 🔵 GOOGLE LOGIN (FIXED ERROR HANDLING)
   async function signUpWithGoogle() {
     try {
       const res = await signInWithPopup(auth, GoogleProvider);
@@ -26,7 +25,6 @@ const AuthContext = ({ children }) => {
     }
   }
 
-  // 🔵 REGISTER (FIXED)
   async function reducer(email, password) {
     try {
       if (!email || !password) {

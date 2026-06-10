@@ -18,7 +18,6 @@ const Checkout = () => {
     readChek();
   }, []);
 
-  // Жалпы сумманы эсептөө
   const totalPrice = chek?.reduce((acc, item) => {
     return acc + (Number(item?.price) || 0) * (item?.count || 1);
   }, 0);
@@ -71,11 +70,8 @@ const Checkout = () => {
     };
 
     try {
-      // 1. Телеграмга жөнөтүү
       await sendTelegram(data);
 
-      // 2. Өчүрүү (404 катасын алдын алуу үчүн parentId колдонобуз)
-      // Бир эле контейнерде бир нече товар болушу мүмкүн, ошондуктан уникалдуу IDлерди алабыз
       const uniqueParentIds = [...new Set(chek.map((item) => item.parentId))];
 
       const deletePromises = uniqueParentIds.map((id) => {
@@ -84,7 +80,6 @@ const Checkout = () => {
 
       await Promise.all(deletePromises);
 
-      // 3. Ийгиликтүү болсо багыттоо
       navigate("/oplata");
     } catch (error) {
       console.error("Submit Error:", error);
@@ -116,7 +111,7 @@ const Checkout = () => {
               <label>Phone *</label>
               <input
                 name="phone"
-                type="tel"
+                type="number"
                 placeholder="+996 --- -- -- --"
                 required
               />
