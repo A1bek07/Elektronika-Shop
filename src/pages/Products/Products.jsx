@@ -22,16 +22,6 @@ const NewProduct = () => {
   function handleSubmit(e) {
     e.preventDefault();
 
-    // if (
-    //   !form.title.trim() ||
-    //   !form.price ||
-    //   !form.category ||
-    //   !form.description.trim()
-    // ) {
-    //   alert("CREATE PRODUCT!!!!");
-    //   return;
-    // }
-
     addProduct(form);
 
     setForm({
